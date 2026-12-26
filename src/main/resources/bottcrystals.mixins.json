@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "bott.crystals.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["CrystalAttackMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
